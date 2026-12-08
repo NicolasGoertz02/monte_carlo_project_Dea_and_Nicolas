@@ -22,6 +22,6 @@ We used Claude (Anthropic) for:
 - summarizing background material
 - formatting the PowerPoint slides
 - help with the code when we were stuck (debugging and implementation questions)
-- reviewing the finished slides and script, and correcting factual errors in them so they match the notebook's results (e.g. crossover dimensions, QMC accuracy)
+- reviewing the finished slides and script
 
 The project idea, the experiments, the analysis, the interpretation of the results and the presentation are our own work and we checked everything the AI suggested before implementing it in parts.
